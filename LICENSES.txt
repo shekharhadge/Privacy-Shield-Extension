@@ -1,0 +1,28 @@
+Privacy Shield Extension
+Version: 1.0.0
+
+THIRD-PARTY LICENSES AND ATTRIBUTIONS
+
+1. EasyList
+
+EasyList is used for advertisement detection and blocking.
+
+Copyright: EasyList Authors and Contributors
+Source: https://easylist.to/
+License: Creative Commons Attribution-ShareAlike 3.0
+
+2. EasyPrivacy
+
+EasyPrivacy is used for tracker detection and blocking.
+
+Copyright: EasyList Authors and Contributors
+Source: https://easylist.to/
+License: Creative Commons Attribution-ShareAlike 3.0
+
+License Information:
+https://easylist.to/pages/licence.html
+
+Full License:
+https://creativecommons.org/licenses/by-sa/3.0/legalcode
+
+All third-party resources remain subject to their respective licenses.

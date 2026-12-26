@@ -1,0 +1,53 @@
+{
+  "manifest_version": 2,
+  "name": "Privacy Shield Extension",
+  "version": "1.0.0",
+  "description": "Protect your online privacy by blocking ads and trackers, detecting fingerprinting, and monitoring website privacy activity.",
+
+  "icons": {
+    "48": "icons/icon48.png",
+    "96": "icons/icon96.png",
+    "128": "icons/icon128.png"
+  },
+
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "storage",
+    "tabs",
+    "notifications",
+    "<all_urls>"
+  ],
+
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "Privacy Shield",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "96": "icons/icon96.png"
+    }
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "privacy-shield@svh-extension",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
